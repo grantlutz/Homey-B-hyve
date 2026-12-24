@@ -1,4 +1,4 @@
-# Homey B-hyve
+# B-hyve Connect
 
 A [Homey Pro](https://homey.app) app for **Orbit B-hyve** smart watering products — hose faucet timers, indoor/underground sprinkler timers, and flood sensors — connected through the Orbit B-hyve cloud API.
 
@@ -27,7 +27,7 @@ This project is a full port of the [Home Assistant B-hyve integration](https://g
 ## Quick start
 
 1. Install: `homey app install` from a clone of this repo (see the [User Guide](docs/USER-GUIDE.md#1-installation)).
-2. Add devices: **Devices → + → Orbit B-hyve → B-hyve Sprinkler Timer**, log in with your B-hyve account, and add your timers.
+2. Add devices: **Devices → + → B-hyve Connect → B-hyve Sprinkler Timer**, log in with your B-hyve account, and add your timers.
 3. Add the zones: repeat with **B-hyve Watering Zone** (login is skipped) — the zone tiles are where watering is controlled, including the "Water for" slider for manual runs.
 4. Flood sensors: repeat with **B-hyve Flood Sensor**.
 
@@ -45,10 +45,14 @@ homey app validate     # validate the app manifest
 
 ## Support
 
-- **Community forum**: [[APP][Pro] B-hyve — Orbit smart watering (unofficial)](https://community.homey.app/t/b-hyve-orbit-smart-watering-unofficial/157617)
+- **Community forum**: [[APP][Pro] B-hyve — Orbit smart watering](https://community.homey.app/t/b-hyve-orbit-smart-watering-unofficial/157617)
 - **Bug reports**: [GitHub issues](https://github.com/grantlutz/Homey-B-hyve/issues)
 
 ## Credits
 
 - [sebr/bhyve-home-assistant](https://github.com/sebr/bhyve-home-assistant) — the Home Assistant integration this port is based on.
+
+## License
+
+[MIT](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party attributions.
 - Orbit B-hyve is a trademark of Orbit Irrigation Products. This app is not affiliated with or endorsed by Orbit.

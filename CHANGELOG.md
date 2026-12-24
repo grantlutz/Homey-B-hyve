@@ -14,6 +14,13 @@ _Nothing yet._
 Resubmission addressing App Store certification feedback.
 
 ### Changed
+- App display name changed from "B-hyve" to "B-hyve Connect" to match the naming of the other Connect apps (app ID `io.github.grantlutz.bhyve` unchanged).
+- Removed the word "unofficial" from the store readme and README; the non-affiliation disclaimer is kept.
+- Added MIT `LICENSE` (Copyright (c) 2026 Grant Lutz, plus upstream Copyright (c) 2020 - 2025 Seb Ruiz), `THIRD_PARTY_NOTICES.md`, `"license": "MIT"` in `package.json`, and manifest credit to Seb Ruiz (sebr/bhyve-home-assistant).
+- Flood-sensor driver images: light-gray photo background replaced with pure white (Guideline 1.4.3); sensor and cable edges preserved.
+- REST client: 20 s timeout on every Orbit cloud request, including reading the response body, so a stalled connection cannot hang polling or pairing (4 new unit tests).
+- Updated `ws` from 8.21.1 to 8.23.0.
+- Synced `package.json` / `package-lock.json` version to 0.1.2; stopped tracking the local `.claude/scheduled_tasks.lock` file.
 - Removed `alarm_battery` from timer and flood-sensor drivers (store rule: a device may use only one battery capability; `measure_battery` stays and low-battery status derives from it). Existing devices clean the capability off automatically.
 - Store readme (`README.txt`) trimmed to a two-paragraph plain-text summary.
 - App image replaced with an Orbit lifestyle photo (hose timer on faucet); driver images replaced with Orbit product photography on white (XR controller, Voyager II rotor, flood sensor) — per reviewer direction toward manufacturer imagery.

@@ -1,4 +1,6 @@
 node_modules/
 .homeybuild/
 env.json
+.claude/*.lock
+._*
 .DS_Store

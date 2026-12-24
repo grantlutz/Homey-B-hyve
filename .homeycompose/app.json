@@ -7,7 +7,7 @@
     "local"
   ],
   "name": {
-    "en": "B-hyve"
+    "en": "B-hyve Connect"
   },
   "description": {
     "en": "Smart watering with Orbit B-hyve timers and flood sensors"
@@ -25,6 +25,13 @@
   "author": {
     "name": "Grant Lutz",
     "email": "grant.lutz@gmail.com"
+  },
+  "contributors": {
+    "developers": [
+      {
+        "name": "Seb Ruiz"
+      }
+    ]
   },
   "source": "https://github.com/grantlutz/Homey-B-hyve",
   "bugs": {

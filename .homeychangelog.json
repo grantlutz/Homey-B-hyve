@@ -3,6 +3,6 @@
     "en": "Initial release: B-hyve timers, watering zones with manual runs and water usage, flood sensors, rain delays, program control, and live push updates."
   },
   "0.1.2": {
-    "en": "Certification fixes: single battery capability per device, shorter store description, official product imagery, and unique icons."
+    "en": "Certification fixes and publish prep: single battery capability per device, shorter store description, official product imagery with a white background for the flood sensor, and unique icons. Renamed to B-hyve Connect, added the MIT license with credit to the Home Assistant B-hyve integration, added timeouts for B-hyve cloud requests, and updated the ws library."
   }
 }

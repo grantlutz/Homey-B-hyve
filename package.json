@@ -1,13 +1,14 @@
 {
   "name": "io.github.grantlutz.bhyve",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Orbit B-hyve for Homey Pro",
+  "license": "MIT",
   "main": "app.js",
   "scripts": {
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "homey-apps-sdk-v3-types": "^0.3.5"
